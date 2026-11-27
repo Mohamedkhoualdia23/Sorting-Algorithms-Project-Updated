@@ -1,13 +1,13 @@
 # Sorting Algorithms — Implementation, Performance Measurement and Comparison
 
 **University:** Université Badji Mokhtar – Annaba  
-**Department:** Computer Science Department  
+**Department:** électronique
 **Module:** Algorithms and Data Structures  
 **Instructor:** Dr. Sabri Ghazi  
 **Student:** Khoualdia Mohamed Nour El Rahmen  
 **Work mode:** Individual  
 **Academic year:** 2026–2027  
-**Language:** C (C11)  
+**Language:** C 
 **Target environment:** Windows 11, Microsoft Visual Studio
 
 ## 1. Project objectives
