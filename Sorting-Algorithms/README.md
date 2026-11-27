@@ -132,8 +132,8 @@ The program generates a CSV file with the following columns:
 
 **Do not enter invented timing or memory numbers here.** After running option 6 on the target Windows 11 computer, copy the resulting measurements into this section and add the computer specifications:
 
-- CPU: *fill in from your computer*
-- RAM: *fill in from your computer*
+- CPU: AMD Ryzen 5 PRO 5675U with Radeon Graphics
+- RAM: 16 GB DDR4, 2400 MT/s
 - OS: Windows 11
 - Compiler: Microsoft Visual Studio / MSVC (record the exact compiler version)
 
