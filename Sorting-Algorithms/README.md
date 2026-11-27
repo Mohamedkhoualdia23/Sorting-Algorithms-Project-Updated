@@ -1,6 +1,6 @@
 # Sorting Algorithms — Implementation, Performance Measurement and Comparison
 
-**University:** Université Badji Mokhtar – Annaba  
+- **University:** Université Badji Mokhtar – Annaba  
 - **Department:** électronique
 - **Module:** Algorithms and Data Structures  
 - **Instructor:** Dr. Sabri Ghazi  
