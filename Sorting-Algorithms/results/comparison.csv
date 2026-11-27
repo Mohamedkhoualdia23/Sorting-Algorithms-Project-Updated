@@ -1,0 +1,20 @@
+algorithm,array_size,input_type,average_time_ms,peak_process_working_set_mb,status
+"Bubble Sort",1000,random,0.600000,5.347656,PASS
+"Selection Sort",1000,random,0.600000,5.347656,PASS
+"Insertion Sort",1000,random,0.200000,5.347656,PASS
+"Merge Sort",1000,random,0.000000,5.347656,PASS
+"Quick Sort",1000,random,0.000000,5.347656,PASS
+"Bubble Sort",5000,random,8.800000,5.382812,PASS
+"Selection Sort",5000,random,10.600000,5.382812,PASS
+"Insertion Sort",5000,random,1.800000,5.382812,PASS
+"Merge Sort",5000,random,0.200000,5.402344,PASS
+"Quick Sort",5000,random,0.000000,5.402344,PASS
+"Bubble Sort",10000,random,34.800000,5.441406,PASS
+"Selection Sort",10000,random,44.200000,5.441406,PASS
+"Insertion Sort",10000,random,7.000000,5.441406,PASS
+"Merge Sort",10000,random,0.600000,5.460938,PASS
+"Quick Sort",10000,random,0.400000,5.460938,PASS
+"Merge Sort",50000,random,3.200000,5.917969,PASS
+"Quick Sort",50000,random,2.800000,5.917969,PASS
+"Merge Sort",100000,random,7.400000,6.496094,PASS
+"Quick Sort",100000,random,6.400000,6.496094,PASS
