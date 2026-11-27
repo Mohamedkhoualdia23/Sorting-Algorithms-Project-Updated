@@ -1,18 +1,30 @@
 # Sorting Algorithms — Implementation, Performance Measurement and Comparison
 
 **University:** Université Badji Mokhtar – Annaba  
-**Department:** électronique
-**Module:** Algorithms and Data Structures  
-**Instructor:** Dr. Sabri Ghazi  
-**Student:** Khoualdia Mohamed Nour El Rahmen  
-**Work mode:** Individual  
-**Academic year:** 2026–2027  
-**Language:** C 
-**Target environment:** Windows 11, Microsoft Visual Studio
+- **Department:** électronique
+- **Module:** Algorithms and Data Structures  
+- **Instructor:** Dr. Sabri Ghazi  
+- **Student:** Khoualdia Mohamed Nour El Rahmen  
+- **Work mode:** Individual  
+- **Academic year:** 2026–2027  
+- **Language:** C 
+- **Target environment:** Windows 11, Microsoft Visual Studio
 
 ## 1. Project objectives
 
-This project implements five classical sorting algorithms from scratch, provides an interactive menu, measures execution time and process memory, and compares the algorithms on reproducible input data. No built-in sorting function is used.
+This project implements five required sorting algorithms in C: Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, and Quick Sort. It provides an interactive menu, correctness checks, execution-time and process-memory measurements, a 100,000-element test for Merge Sort and Quick Sort, multi-size comparisons, and CSV export.
+
+
+The student computer specifications supplied for this report:
+
+| Component | Specification |
+|---|---|
+| CPU | AMD Ryzen 5 PRO 5675U with Radeon Graphics |
+| Cores / logical processors | 6 / 12 |
+| RAM | 16 GB DDR4, 2400 MT/s |
+| GPU | AMD Radeon Graphics (integrated) |
+| OS | Windows 11 |
+
 
 ## 2. Implemented algorithms
 
